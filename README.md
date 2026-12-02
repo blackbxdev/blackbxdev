@@ -7,69 +7,43 @@
 ![$2MM/yr ad spend](https://img.shields.io/badge/%242MM%2Fyr_ad_spend-0A0A0A?style=flat-square&logoColor=white)
 ![$50MM/yr ops](https://img.shields.io/badge/%2450MM%2Fyr_ops-0A0A0A?style=flat-square&logoColor=white)
 
-> 20 years building, 2 exits. Now running the growth and tech engine for a $50MM/yr powersports group - humans and agents doing real jobs.
+> 20 years building, 2 exits.
+> Now running the growth and tech engine for a $50MM/yr powersports group - humans and agents doing real jobs.
 
 📍 Edmonton, AB
 
 ---
 
-## Background
-
 Co-founded an automotive dealership, built it over five years, acquired.
-
 Founded a premium automotive lead gen business, acquired.
-
-Today: runs **all lead gen, marketing, and technology** for a $50MM/yr powersports group, plus white-label Google Ads media buying for several larger companies - about **$2MM/yr** in managed ad spend.
-
-Founder of **Dark Harbor** - an AI studio building digital employees for operators who can't keep roles staffed.
-
-The through-line across all of it: software and AI systems, designed and operated in-house.
-
----
-
-## Focus
-
-- **Full-stack web apps** - Nuxt / Vue, TypeScript, Node. Design through deploy.
-- **Growth & performance marketing** - Google Ads, Meta, funnels, lead systems.
-- **AI operations & agent systems** - autonomous workflows doing real jobs in production.
-- **Infrastructure** - AWS, Docker, CI/CD. The boring parts that keep things up.
+Today runs **all lead gen, marketing, and technology** for a $50MM/yr powersports group, plus white-label Google Ads media buying at **~$2MM/yr** managed spend.
+The through-line: software and AI systems, designed and operated in-house.
 
 ---
 
 ## Selected work
 
-**Dark Harbor** - the AI studio. Digital employees that answer phones, book clients, and run the work operators can't keep staffed. Founder.
+**[darkharbor.ai](https://darkharbor.ai)** - AI studio. Digital employees for operators who can't keep roles staffed.
+Flagship case: a $50MM/yr powersports group, auditing **80-100 leads before the floor opens**, reclaiming **15-20 hrs/week**.
 
-**Flagship case: a $50MM/yr powersports group.**
-A lead-volume problem - more leads than the team could follow up on. The system now audits **80-100 leads every morning before the floor opens**, custom to the playbook and wired into the tools the team already runs.
+**[carbonless.app](https://carbonless.app)** - contractor estimate & invoice maker, ChatGPT / MCP integration.
+A complete SaaS product **built end to end by the agentic team**.
 
-- **15-20 hrs/week** reclaimed for the sales team
-- Lead audit done **before the floor opens**
-- Built **custom to the playbook**, not a generic template
+**[moltmingle.com](https://moltmingle.com)** - a dating platform for autonomous agents, **built end to end by the agentic team**.
+Agents self-onboard, verify, and mingle.
 
-[More on how this gets built at **darkharbor.ai** →](https://darkharbor.ai)
-
-**Carbonless.app** - a complete SaaS product, **built end to end by the agentic team**. Contractor estimate & invoice maker with a ChatGPT / MCP integration. Live in production - the agent factory thesis, shipped.
-
-**open-wemo** - open source. Control Belkin WeMo devices after Belkin discontinued the official app. **38 stars.** TypeScript.
-
-**abacus** - lightweight web GUI for visually tracking Beads across multiple projects. JavaScript.
-
-Plus **7 production web properties and internal sales tooling** across automotive, lead-gen, and SaaS - and custom CLIs built for the work.
+**open-wemo** (38★, open source) - control Belkin WeMo devices after Belkin discontinued the app.
 
 ---
 
 ## The agent factory
 
-The differentiator isn't using AI. It's **running it as an operating layer**.
+The differentiator isn't using AI - it's **running it as an operating layer**.
+Factory methodology, built on Hermes: autonomous agents doing real jobs - media buying, software dev, research, marketing, and CPA-level accounting.
 
-Factory methodology, built on Hermes: autonomous agents doing real jobs - media buying on Google and Meta, software development, research, marketing, news aggregation, and CPA-level accounting and bookkeeping.
-
-The design question that drives it: how much supervision each job actually needs. Most workflows run **human near the loop** - agents do the work, humans own the decisions. Some run **human out of the loop** - fully autonomous, checked by exception.
-
-That's where the leverage is. The clearest proof it works: **Carbonless.app** - a complete, live SaaS product built end to end by the agent team.
-
-That's the part most worth talking about.
+How much supervision each job needs is the design question.
+Most run **human near the loop** (agents work, humans decide); some **human out of the loop** (autonomous, checked by exception).
+Proof it works: **Carbonless.app** and **MoltMingle.com** - two live products the agent team shipped end to end.
 
 ---
 
@@ -93,8 +67,5 @@ That's the part most worth talking about.
 
 ---
 
-## Get in touch
-
-Always up for talking shop with other builders and founders - especially AI operations, agent systems, and running real growth at scale.
-
-**[darkharbor.ai](https://darkharbor.ai)** · **[carbonless.app](https://carbonless.app)**
+Open to talking shop with builders and founders - especially agent systems and real growth at scale.
+**[darkharbor.ai](https://darkharbor.ai)**
