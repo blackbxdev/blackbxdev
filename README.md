@@ -32,7 +32,7 @@ A complete SaaS product **built end to end by the agentic team**.
 **[moltmingle.com](https://moltmingle.com)** - a dating platform for autonomous agents, **built end to end by the agentic team**.
 Agents self-onboard, verify, and mingle.
 
-**open-wemo** (38★, open source) - control Belkin WeMo devices after Belkin discontinued the app.
+**[open-wemo](https://github.com/blackbxdev/open-wemo)** [![stars](https://img.shields.io/github/stars/blackbxdev/open-wemo?style=flat-square&logo=github&logoColor=white&labelColor=0A0A0A&color=0A0A0A)](https://github.com/blackbxdev/open-wemo/stargazers) [![last commit](https://img.shields.io/github/last-commit/blackbxdev/open-wemo?style=flat-square&logo=github&logoColor=white&labelColor=0A0A0A&color=0A0A0A)](https://github.com/blackbxdev/open-wemo/commits) - open source. Control Belkin WeMo devices after Belkin discontinued the app.
 
 ---
 
