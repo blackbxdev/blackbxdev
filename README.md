@@ -15,9 +15,9 @@
 
 ## Background
 
-Co-founded a car dealership, built it over five years, acquired.
+Co-founded an automotive dealership, built it over five years, acquired.
 
-Founded a premium automotive lead business, acquired.
+Founded a premium automotive lead gen business, acquired.
 
 Today: runs **all lead gen, marketing, and technology** for a $50MM/yr powersports group, plus white-label Google Ads media buying for several larger companies - about **$2MM/yr** in managed ad spend.
 
