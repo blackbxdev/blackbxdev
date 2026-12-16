@@ -10,14 +10,14 @@
 > 20 years building, 2 exits.
 > Now running the growth and tech engine for a $50MM/yr powersports group - humans and agents doing real jobs.
 
-📍 Edmonton, AB
+Edmonton, AB
 
 ---
 
 Co-founded an automotive dealership, built it over five years, acquired.
 Founded a premium automotive lead gen business, acquired.
 Today runs **all lead gen, marketing, and technology** for a $50MM/yr powersports group, plus white-label Google Ads media buying at **~$2MM/yr** managed spend.
-The through-line: software and AI systems, designed and operated in-house.
+Specialty: software and AI systems, designed and operated in-house.
 
 ---
 
@@ -36,10 +36,10 @@ Agents self-onboard, verify, and mingle.
 
 ---
 
-## The agent factory
+## The agent studio
 
 The differentiator isn't using AI - it's **running it as an operating layer**.
-Factory methodology, built on Hermes: autonomous agents doing real jobs - media buying, software dev, research, marketing, and CPA-level accounting.
+Studio methodology, built on Hermes: autonomous agents doing real jobs - media buying, software dev, research, marketing, and CPA-level accounting.
 
 How much supervision each job needs is the design question.
 Most run **human near the loop** (agents work, humans decide); some **human out of the loop** (autonomous, checked by exception).
@@ -68,4 +68,3 @@ Proof it works: **Carbonless.app** and **MoltMingle.com** - two live products th
 ---
 
 Open to talking shop with builders and founders - especially agent systems and real growth at scale.
-**[darkharbor.ai](https://darkharbor.ai)**
