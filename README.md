@@ -13,7 +13,9 @@
 ---
 
 Co-founded a private automotive dealer group and built it up over five years, acquired.
+
 Founded a premium automotive lead gen business, acquired.
+
 Today runs **all lead gen, marketing, and technology** for a $50MM/yr powersports group along with white-label Google Ads media buying at **~$2MM/yr** managed spend.
 
 Specialty: software and AI systems, designed and operated in-house with a business-focused mindset.
